@@ -1,0 +1,8 @@
+Model,TN,FP,FN,TP
+Logistic Regression,1836,477,396,2872
+Gaussian Naive Bayes,2310,3,3262,6
+K-Nearest Neighbours,1720,593,375,2893
+Linear Discriminant Analysis,1811,502,379,2889
+Random Forest,1863,450,455,2813
+Extra Trees,1840,473,458,2810
+Soft Voting,2092,221,866,2402
